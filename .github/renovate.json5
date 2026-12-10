@@ -2,7 +2,7 @@
   "extends": [
     "config:best-practices"
   ],
-  "minimumReleaseAge": "3 days",
+  "minimumReleaseAge": "1 month",
   "enabledManagers": [
     "github-actions"
   ],
